@@ -1,76 +1,81 @@
 * {
-margin: 0;
-padding: 0;
-box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-body{
+
+body {
     height: 100vh;
-font-family: sans-serif;
-background-color: antiquewhite;
+    font-family: sans-serif;
+    background-color: antiquewhite;
 }
-.container{
-height: 100%;
-display: flex;
-flex-direction: column;
-padding: 30px;
-display: grid;
-grid-template-columns: repeat(4,1fr);
-grid-template-rows: repeat(2,1fr);
-gap: 12px;
+
+.container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 12px;
 
 }
+
 .container div {
-  padding: 15px;
-  border-radius: 10px;
+    padding: 15px;
+    border-radius: 10px;
 }
+
 .a1 {
-background-color: rgb(115 63 200);
-color: white;
-display: flex;
-flex-direction: column;
-gap: 12px;
-grid-column: span 2;
-position: relative;
+    background-color: rgb(115 63 200);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    grid-column: span 2;
+    position: relative;
 }
+
 .a2 {
-background-color: rgb(73 85 107);
-color: white;
-display: flex;
-flex-direction: column;
-gap: 12px;
+    background-color: rgb(73 85 107);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
+
 .a3 {
- background-color:  rgb(255 255 255);
-display: flex;
-flex-direction: column;
-gap: 12px;
+    background-color: rgb(255 255 255);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
+
 .a4 {
-background-color: rgb(255 255 255);
-display: flex;
-flex-direction: column;
-gap: 12px;
+    background-color: rgb(255 255 255);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
+
 .a5 {
-  background-color: rgb(24 32 45);
-  grid-column: span 2;
-color: white;
-display: flex;
-flex-direction: column;
-gap: 12px;
+    background-color: rgb(24 32 45);
+    grid-column: span 2;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
+
 img {
-border-radius: 8px;
+    border-radius: 8px;
 
 }
 
 .svg {
 
-position: absolute;
-top: 1px;
-right: 50px;
+    position: absolute;
+    top: 1px;
+    right: 50px;
 }
-
-
-
-
